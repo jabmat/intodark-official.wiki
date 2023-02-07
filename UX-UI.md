@@ -1,7 +1,7 @@
 # AC
 As this is my first website from scratch I've decided to go through all the process - starting with UX/UI design.
 
-Template for this site was previously on WordpRess: http://intodark.com.pl/
+Template for this site was previously on WordPress: http://intodark.com.pl/
 
 ## Sketch lo-fi
 a. intro-page
