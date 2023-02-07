@@ -1,6 +1,8 @@
 # AC
 As this is my first website from scratch I've decided to go through all the process - starting with UX/UI design.
 
+Template for this site was previously on WordpRess: http://intodark.com.pl/
+
 ## Sketch lo-fi
 a. intro-page
 ![image](https://user-images.githubusercontent.com/108299971/215989974-d13bf73e-e028-4a2c-b0da-1775dc6062ff.png)
